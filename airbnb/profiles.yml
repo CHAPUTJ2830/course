@@ -1,0 +1,16 @@
+airbnb:
+  outputs:
+    dev:
+      type: snowflake
+      account: xuvcrwr-nl78386
+      user: dbt
+
+      role: TRANSFORM
+      private_key: "-----BEGIN ENCRYPTED PRIVATE KEY-----\nMIIFNTBfBgkqhkiG9w0BBQ0wUjAxBgkqhkiG9w0BBQwwJAQQgsDFcuzwdNiKSa1b\nnvb1JAICCAAwDAYIKoZIhvcNAgkFADAdBglghkgBZQMEASoEEJcy1pUR7alYWddq\nx0/2IDIEggTQBKWQvYBYH7vdJRhGObIuG+NicDQ5CtDXP6tR/XTpTswUhpBwqjKi\nlj4T/S1SHKbEW4lmSTLbKxbrRpx4bWF397xmzGa45ICxQtoFGvNPiHezudtAbiSI\nDa94swxdmPAlcq4z74y5zHej3kGtPSWKVjOBrw8A8AzK9Kv7+Fzj2g/JzxAKnu2M\nLUJee7LvvtnS5E3MYpsrEMD9iHdCYZ3EFv5FtQ0RCuuuaw/fCCj+NAxDlb4yMJNd\nmYBk3h/r9dVUO2XVFx4bJ3saZght2krcYYA6Fj2N5DwAzRtnqldwlNMLE5Vlg06I\nJoDKmtOHz+4zPoz8wTLi8VkHmrBFetGarcik5CRB+Ey63i8n/fUGrVmvPT3InNZo\nZ3gVWdLftD7wKqW7JuPHebl0AvWyHJvDXAxFFwm3E7DkOuecegcAMQ0hc/kqbQtb\ntrYZTzQbq6adKfavAGG7Ewv5+xOtU4xi7BpalA15V2nR4lDTxVYeXjazqmXCLb9x\n3ZAbNXjmIE40srk6t6z7LP92HXc80cbjmUPp3fibfn+qeu5KzflvrpB7fe1M9Q9R\nuJluK5UUWsFKWxe319otOqsxXSarIxyiDeHZETpg0ejpVewXXFrABR+dRzuPNpWW\nbBqGHT6q3Xh1qqnZikkxoZNOpIWaQVMiyLagfyt75hNB6zJFyDbGEfjkLjnQ6Mo6\nwP6NWKM/HvnAA719Nw42ntAvo11cOxK5dmZgMLw7GFu8PerKc1+d9jQtxVKwikd8\n1V9KQAewz6dy+BZp48xktjgDib9XYTdCwy/CJ88tz4z9BErDl70/KV1Z1vXPaNvz\no7T+CG+0wxcXfwhBRMXc6NDqF906dzRyI0mt+JBQeuqXnbUHxDFYvisMBhZfvS1H\nU8yTNKMSa9Zzdp3t2j6UmD1tmQfGODlJg45vO7T1OrgHtzH+cEXI9DDo8HA83a+D\nsc9qp0+kS45svHDN0uY00Vi9LYHSf8spGNb877n846HMpcn5a4kSJIe0PyZqN+lZ\n6DEoXixnUVAowhdXIhiE9YWhKVZiOIlAmCj8uVrvwYKaZCms1q4h0+gig9O8dwrk\nHJNCGxxQiDkn8+f0Wc4AM0GVmiojQUMJUUpOlUBD11CWwBC3DqRWK+IJR8v4uwG9\nTDTRWB5t6C7DI3AVHeu15QNPLUkLyPz5iDUeRt10afMCD1NdZWGqjNMsP13R43on\nfm7l33jeC0VZFUOVki3YfG6y84oL+QcBSDxC0tJeHu2BfG6EyLUKlbHjAacg4uYJ\njwekm25GE22PN+jgAj/aiprQz7ToF48WDQwXg7Yq6BK/z/YuXG+TpTVlyzxXgp14\nzRBvFX3muKUCXpbba/tEpuHkXWdyIiRCnXJ9/cgmI4EQeus5bLq9tX7z02kKQRYz\nFxcbxwEOm54aDl2Zndo7BMou7s5VDBP8I0PIQ2UjDAVrHmZJ/PsVQ/OWGmVGU3s8\nPA3NL1z0OOWo6gvQH5t/7b/Gt3zNshhqZKpSrICSDtao0V5kyHrHqAy3vRPKPu9B\nJ4SqN4K3Me1myN5E7Tfmwxs+P/zDl60BBCwDVp45T/yU5D2gI2qrLhM45V9TN8Uq\npS5H0f7qGCvqkpmAqmN5fIKpD0/nLxxxXjHqG2OZ+k8HWu0rU5a1aNQ=\n-----END ENCRYPTED PRIVATE KEY-----\n"
+      private_key_passphrase: q
+
+      database: AIRBNB
+      schema: DEV
+      threads: 1
+      warehouse: COMPUTE_WH
+  target: dev
